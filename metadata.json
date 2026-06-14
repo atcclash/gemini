@@ -1,0 +1,6 @@
+{
+  "name": "The Tiebreaker",
+  "description": "Strategic, rigorous AI decision-maker helper featuring SWOT, Pros/Cons, Comparison matrixes, and Devil's Advocate rebuttals for balanced strategic analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
