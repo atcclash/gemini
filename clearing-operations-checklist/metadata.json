@@ -1,0 +1,6 @@
+{
+  "name": "Clearing Operations Checklist",
+  "description": "An investment bank operations desk checklist tool for Euroclear settlement and daily transactional check-offs, including manager sign-off credentials and multi-day auditing logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
